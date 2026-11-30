@@ -184,13 +184,14 @@ async def google_oauth_callback(code: str, state: str, response: Response):
     cookie_val = serialize_session(session_data)
     redirect_target = f"{settings.FRONTEND_URL}?oauth_success=true"
 
+    is_prod = settings.ENVIRONMENT.lower() == "production"
     redirect_resp = RedirectResponse(url=redirect_target, status_code=status.HTTP_302_FOUND)
     redirect_resp.set_cookie(
         key=settings.SESSION_COOKIE_NAME,
         value=cookie_val,
         httponly=True,
-        secure=False,  # Set False for local localhost development
-        samesite="lax",
+        secure=is_prod,
+        samesite="none" if is_prod else "lax",
         max_age=settings.SESSION_COOKIE_MAX_AGE_SECONDS,
     )
     return redirect_resp
