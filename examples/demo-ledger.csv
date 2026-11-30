@@ -1,0 +1,14 @@
+# DEMO-ledger-March.csv
+# NOTICE: This file contains FICTIONAL demonstration ledger data for DEMO Trading.
+# Intended strictly for SkillBridge AI workflow demonstration and testing.
+Date,Transaction_ID,Description,Category,Type,Amount,Currency
+2026-03-01,TXN-101,Consulting Services - Client Alpha,Revenue,Credit,4500.00,USD
+2026-03-05,TXN-102,Cloud Server Hosting - AWS,Infrastructure,Debit,320.50,USD
+2026-03-09,TXN-103,Hardware Upgrade - Monitor,Equipment,Debit,450.00,USD
+2026-03-12,TXN-104,Software Subscriptions - GitHub,Tooling,Debit,84.00,USD
+2026-03-15,TXN-105,Advisory Retainer - Client Beta,Revenue,Credit,3200.00,USD
+2026-03-18,TXN-106,Office Supplies - Desk Accessories,Office,Debit,145.25,USD
+2026-03-22,TXN-107,Audit Consultation - External Advisory,Professional Fees,Debit,600.00,USD
+2026-03-28,TXN-108,Coworking Space Rent,Facilities,Debit,850.00,USD
+2026-03-30,TXN-109,Implementation Milestone - Client Gamma,Revenue,Credit,2100.00,USD
+2026-03-31,TXN-110,Internet & Connectivity,Utilities,Debit,120.00,USD
